@@ -3,7 +3,7 @@
 
 package:
   name: r-flowml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aff059355fde3a62ff9c266c96246f0f1e8dd0e25d6dcb453f1d638399a546ec
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
